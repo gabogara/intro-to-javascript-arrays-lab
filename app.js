@@ -8,7 +8,7 @@ Exercise 1 has been completed for you:
 
 const foods = [];
 
-console.log("Exercise 1 result:", foods);
+//console.log("Exercise 1 result:", foods);
 
 //----------------------------------------------------------------------------------
 /*
@@ -21,7 +21,7 @@ Note: 'pizza' should be the first item in the array, followed by 'cheeseburger'.
 Complete Exercise 2 in the space below:
 */
 foods.push("Pizza", "cheeseburger");
-console.log("Exercise 2 result:", foods);
+//console.log("Exercise 2 result:", foods);
 
 //-------------------------------------------------------------------------------------
 
@@ -35,7 +35,7 @@ Complete Exercise 3 in the space below:
 
 foods.unshift("taco");
 
-console.log("Exercise 3 result:", foods);
+//console.log("Exercise 3 result:", foods);
 
 // ["Taco","Pizza", "cheeseburger"]
 
@@ -54,7 +54,7 @@ Complete Exercise 4 in the space below:
 
 const favFood = foods[1];
 
-console.log("Exercise 4 result:", favFood);
+//console.log("Exercise 4 result:", favFood);
 
 //-------------------------------------------------------------------------------------
 
@@ -68,7 +68,19 @@ Complete Exercise 5 in the space below:
 
 foods.splice(2, 0, "tofu");
 
-console.log("Exercise 5 result:", foods);
+//console.log("Exercise 5 result:", foods);
 
 // ["Taco","Pizza", "Tofu" , "cheeseburger"]
 //----------------------------------------------------------------------------------
+
+/*
+Exercise 6: Replace elements
+
+1) Replace 'pizza' in the `foods` array with 'sushi' and 'cupcake'.
+
+Complete Exercise 6 in the space below:
+*/
+
+foods.splice(1, 1, "sushi", "cupcake");
+
+console.log("Exercise 6 result:", foods);
