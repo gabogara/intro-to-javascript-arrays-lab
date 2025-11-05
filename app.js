@@ -8,7 +8,7 @@ Exercise 1 has been completed for you:
 
 const foods = [];
 
-//console.log("Exercise 1 result:", foods);
+console.log("Exercise 1 result:", foods);
 
 //----------------------------------------------------------------------------------
 /*
@@ -21,7 +21,7 @@ Note: 'pizza' should be the first item in the array, followed by 'cheeseburger'.
 Complete Exercise 2 in the space below:
 */
 foods.push("Pizza", "cheeseburger");
-//console.log("Exercise 2 result:", foods);
+console.log("Exercise 2 result:", foods);
 
 //-------------------------------------------------------------------------------------
 
@@ -35,7 +35,7 @@ Complete Exercise 3 in the space below:
 
 foods.unshift("taco");
 
-//console.log("Exercise 3 result:", foods);
+console.log("Exercise 3 result:", foods);
 
 // ["Taco","Pizza", "cheeseburger"]
 
@@ -54,7 +54,7 @@ Complete Exercise 4 in the space below:
 
 const favFood = foods[1];
 
-//console.log("Exercise 4 result:", favFood);
+console.log("Exercise 4 result:", favFood);
 
 //-------------------------------------------------------------------------------------
 
@@ -68,7 +68,7 @@ Complete Exercise 5 in the space below:
 
 foods.splice(2, 0, "tofu");
 
-//console.log("Exercise 5 result:", foods);
+console.log("Exercise 5 result:", foods);
 
 // ["Taco","Pizza", "Tofu" , "cheeseburger"]
 //----------------------------------------------------------------------------------
@@ -83,7 +83,8 @@ Complete Exercise 6 in the space below:
 
 foods.splice(1, 1, "sushi", "cupcake");
 
-//console.log("Exercise 6 result:", foods);
+console.log("Exercise 6 result:", foods);
+
 // ["Taco","sushi", "cupcake", "tofu" , "cheeseburger"]
 //----------------------------------------------------------------------------------
 
@@ -100,7 +101,7 @@ Complete Exercise 7 in the space below:
 
 const yummy = foods.slice(1, 3);
 
-//console.log("Exercise 7 result:", yummy);
+console.log("Exercise 7 result:", yummy);
 
 // yummy = ["sushi", "cupcake"];
 
@@ -119,7 +120,7 @@ Complete Exercise 8 in the space below:
 
 const soyIdx = foods.indexOf("tofu");
 
-//console.log("Exercise 8 result:", soyIdx);
+console.log("Exercise 8 result:", soyIdx);
 
 // ["Taco","sushi", "cupcake", "tofu" , "cheeseburger"]
 //-----------------------------------------------------------------------------------
@@ -140,7 +141,7 @@ Complete Exercise 9 in the space below:
 
 const allFoods = foods.join(" -> ");
 
-//console.log("Exercise 9 result:", allFoods);
+console.log("Exercise 9 result:", allFoods);
 
 //----------------------------------------------------------------------------------
 
@@ -157,7 +158,7 @@ Complete Exercise 10 in the space below:
 
 const hasSoup = foods.includes("soup");
 
-//console.log("Exercise 10 result:", hasSoup);
+console.log("Exercise 10 result:", hasSoup);
 
 //-----------------------------------------------------------------------------------
 
@@ -183,7 +184,7 @@ for (const n of nums) {
   }
 }
 
-//console.log("Exercise 11 result:", odds);
+console.log("Exercise 11 result:", odds);
 //--------------------------------------------------------------
 
 /*
@@ -215,10 +216,10 @@ for (const n of nums) {
   if (n % 3 === 0 && n % 5 === 0) fizzbuzz.push(n);
 }
 
-// console.log("Exercise 12 Results:");
-// console.log("  fizz:", fizz);
-// console.log("  buzz:", buzz);
-// console.log("  fizzbuzz:", fizzbuzz);
+console.log("Exercise 12 Results:");
+console.log("  fizz:", fizz);
+console.log("  buzz:", buzz);
+console.log("  fizzbuzz:", fizzbuzz);
 
 //----------------------------------------------------------------
 /*
@@ -242,7 +243,7 @@ const numArrays = [
 
 const numList = numArrays[numArrays.length - 1];
 
-//console.log("Exercise 13 result:", numList);
+console.log("Exercise 13 result:", numList);
 
 //-----------------------------------------------------------------------
 /*
@@ -258,7 +259,7 @@ Complete Exercise 14 in the space below:
 
 const num = numArrays[2][1];
 
-//console.log("Exercise 14 result:", num);
+console.log("Exercise 14 result:", num);
 
 //------------------------------------------------------------------------
 /*
